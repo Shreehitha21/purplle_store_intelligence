@@ -1,0 +1,29 @@
+# requirements.txt
+# API & Web
+fastapi==0.109.2
+uvicorn==0.27.1
+streamlit==1.31.0
+
+# Computer Vision & ML
+opencv-python-headless==4.9.0.80
+ultralytics==8.1.10 # Contains YOLOv8
+# Note: ByteTrack will be added as a submodule or custom script in Phase 4 due to dependency quirks
+
+# Data & Database
+pandas==2.2.0
+numpy==1.26.4
+SQLAlchemy==2.0.25
+alembic==1.13.1
+psycopg2-binary==2.9.9
+redis==5.0.1
+
+# Configuration & Utilities
+pydantic==2.6.1
+pydantic-settings==2.1.0
+python-dotenv==1.0.1
+
+# Visualization
+plotly==5.18.0
+
+# Testing
+pytest==8.0.0

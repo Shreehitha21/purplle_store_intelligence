@@ -1,0 +1,15 @@
+camera_id,person_id,event_type,zone,timestamp
+CAM2,cam2_person_322,ZONE_ENTER,Maybelline_Counter,2026-06-02 10:00:10
+CAM2,cam2_person_322,ZONE_EXIT,Maybelline_Counter,2026-06-02 10:00:11
+CAM2,cam2_person_322,ZONE_ENTER,Maybelline_Counter,2026-06-02 10:00:11
+CAM2,cam2_person_322,ZONE_EXIT,Maybelline_Counter,2026-06-02 10:00:12
+CAM2,cam2_person_322,ZONE_ENTER,Maybelline_Counter,2026-06-02 10:00:12
+CAM5,cam5_person_1185,QUEUE_ENTER,Billing_Queue,2026-06-02 10:00:16
+CAM5,cam5_person_1185,QUEUE_EXIT,Billing_Queue,2026-06-02 10:00:16
+CAM2,cam2_person_381,ZONE_ENTER,Maybelline_Counter,2026-06-02 10:00:30
+CAM2,cam2_person_381,ZONE_EXIT,Maybelline_Counter,2026-06-02 10:00:30
+CAM5,cam5_person_1264,QUEUE_ENTER,Billing_Queue,2026-06-02 10:00:48
+CAM5,cam5_person_1264,QUEUE_EXIT,Billing_Queue,2026-06-02 10:00:49
+CAM5,cam5_person_1286,QUEUE_ENTER,Billing_Queue,2026-06-02 10:01:12
+CAM5,cam5_person_1286,QUEUE_EXIT,Billing_Queue,2026-06-02 10:01:13
+CAM2,cam2_person_763,ZONE_ENTER,Maybelline_Counter,2026-06-02 10:01:31

@@ -1,0 +1,17 @@
+# Virtual Environment
+venv/
+.env
+__pycache__/
+*.pyc
+
+# Hackathon Video Data (DO NOT PUSH)
+*.mp4
+*.avi
+*.mkv
+*.mov
+data/videos/
+raw_data/
+
+# IDE settings
+.vscode/
+.idea/
