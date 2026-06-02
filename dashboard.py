@@ -131,8 +131,11 @@ if filter_staff and footfall > 2:
 transactions = overview_data.get('total_transactions', 0)
 aov = overview_data.get('average_order_value', 0)
 revenue = overview_data.get('total_revenue', 0.0)
-conv_rate = round((transactions / footfall * 100), 2) if footfall > 0 else 0.0
 
+# --- FIXED CONVERSION RATE CALCULATION ---
+# Clamps the conversion rate to a maximum of 100% to handle initial data mismatches or multi-order guests gracefully.
+raw_conv = (transactions / footfall * 100) if footfall > 0 else 0.0
+conv_rate = round(min(100.0, raw_conv), 2)
 # --- TOP ROW: KPI METRICS ---
 col1, col2, col3, col4, col5 = st.columns(5)
 
